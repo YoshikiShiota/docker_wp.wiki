@@ -1,0 +1,12 @@
+## wsl2導入方法
+[WSL2導入｜WinアップデートからWSL2を既定にするまでのスクショ](https://qiita.com/tomokei5634/items/27504849bb4353d8fef8)
+
+## wsl2 + docker 環境構築
+[Windows 10 Home で WSL 2 + Docker を使う](https://qiita.com/KoKeCross/items/a6365af2594a102a817b)
+
+## docker-compose で wp 構築
+[docker-composeでWordpressの構築 (Windows)](https://qiita.com/pochopocho13/items/b13462d2606cda34c02f)
+
+![docker_wp](https://user-images.githubusercontent.com/31162999/89733080-f55d5580-da8d-11ea-8f05-040b63eaffb9.JPG)
+
+
