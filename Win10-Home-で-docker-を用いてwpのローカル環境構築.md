@@ -1,3 +1,7 @@
+# やりたいこと
+下記記事のようにWPを記事の入稿機能だけをもったバックエンドサーバーとして用意して、Viewをvue.jsで作成する  
+[React SSR＋WordPress REST APIをDocker Composeで試す](https://qiita.com/KeitaMoromizato/items/37a732831ed21a9ef318)
+
 ## wsl2導入方法
 [WSL2導入｜WinアップデートからWSL2を既定にするまでのスクショ](https://qiita.com/tomokei5634/items/27504849bb4353d8fef8)
 
@@ -12,5 +16,12 @@
 ## docker コンテナ
 シャットダウンするとコンテナ停止するので使用する際は起動  
 [Dockerコンテナの作成、起動〜停止まで](https://qiita.com/kooohei/items/0e788a2ce8c30f9dba53)
+
+## カスタム投稿タイプの追加
+`functions.php` から
+
+## WP REST API プラグイン追加
+[公式ドキュメント](https://ja.wp-api.org/)  
+※設定 > パーマリンク設定 > 共通設定を投稿名 に変更しないとプラグインが動かない
 
 
